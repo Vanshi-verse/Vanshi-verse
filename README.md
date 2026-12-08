@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Vanshika Jain! 👋
 
-<!--
-**Vanshi-verse/Vanshi-verse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BCA Student at Pacific University  
+💻 Aspiring Software Developer  
+🌱 Currently learning Java, Python, DSA and Web Development  
+🚀 Building projects and improving my programming skills.
 
-Here are some ideas to get you started:
+## 🛠️ Technologies & Tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C, C++, Java, Python
+- **Web:** HTML, CSS, JavaScript
+- **Database:** SQL, DBMS
+- **Tools:** Git, GitHub, VS Code
+
+## 🌟 My Projects
+
+- [My Portfolio](https://github.com/Vanshi-verse/My-Portfolio)
+- [Second Portfolio](https://github.com/Vanshi-verse/Vanshika-Portfolio-2)
+
+## 🎯 Current Goals
+
+- Improve problem-solving skills
+- Practice Data Structures & Algorithms
+- Build meaningful projects
+- Grow as a software developer
+
+## 📫 Connect With Me
+
+- GitHub: [@Vanshi-verse](https://github.com/Vanshi-verse)
+
+---
+
+*Learning, building and growing one step at a time!* ✨
